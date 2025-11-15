@@ -1,1 +1,37 @@
-Welcome to the c2lora wiki!
+# c2lora - Codec 2 digital voice over LoRa radio
+
+## Status
+
+* Just getting started
+
+## Near-term TODO:
+
+* get cross-compile build working
+* blink an LED
+* establish a bootloader in a protected area of flash (so we don't have to re-flash the bootloader every time)
+* see if we can get a gdb debug channel (USB? SWD? ...)
+* get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
+* start writing/wrapping drivers:
+> * RTC
+> * GPIO
+
+## Goals
+
+* Stream digital voice over LoRa radio packets (not necessarily real time).
+* Create a real-time embedded software project in [Nim](https://nim-lang.org/).
+* Use the [Awsm framework](https://github.com/dwhall/awsm) for event-driven concurrency.
+* Create a hardware-accelerated scheduler.
+
+## Platform
+
+See [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
+
+## Development environment
+
+* git 2.51 or later
+* [Nim 2.2.0](https://nim-lang.org/install.html) or later
+* [ARM GNU Toolchain Version 14.3.Rel1](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads)
+    - pick a file from the section "ARM AArch32 bare-metal target (arm-none-eabi)"
+    - provides a GCC 14.3 cross-compiler
+    - nim has better interop with gcc than clang
+* SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
