@@ -9,6 +9,7 @@
 
 * Processor: [Nordic nRF52840](https://www.nordicsemi.com/Products/nRF52840)
     - Datasheet: [nRF52840 Product Specification v1.11](https://docs.nordicsemi.com/bundle/ps_nrf52840/page/keyfeatures_html5.html)
+    - [Memory map](https://docs.nordicsemi.com/bundle/ps_nrf52840/page/memory.html)
     - 64 MHz Cortex-M4 with FPU
     - 1 MB Flash, 256 KB RAM
     - 2.4 GHz RF: Bluetooth LE, ANT, 802.15.4
