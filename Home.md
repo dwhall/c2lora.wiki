@@ -29,6 +29,7 @@ See [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
 ## Development environment
 
 * git 2.51 or later
+* [github repo](https://github.com/dwhall/c2lora/)
 * [Nim 2.2.0](https://nim-lang.org/install.html) or later
 * [ARM GNU Toolchain Version 14.3.Rel1](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads)
     - pick a file from the section "ARM AArch32 bare-metal target (arm-none-eabi)"
