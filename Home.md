@@ -36,3 +36,4 @@ See [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
     - provides a GCC 14.3 cross-compiler
     - nim has better interop with gcc than clang
 * SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
+* [libc](https://github.com/dwhall/c2lora/wiki/libc)
