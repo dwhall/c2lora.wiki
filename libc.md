@@ -16,6 +16,6 @@ Nim compiles to C or C++.  We also configure Nim's compiler to use `arm-none-eab
 
 # References
 
-1) [C Runtime](https://www.inferara.com/en/blog/c-runtime/
+1) [C Runtime](https://www.inferara.com/en/blog/c-runtime/)
 2) [Choosing libc](https://medium.com/@inferara/choosing-the-right-c-library-for-embedded-systems-newlib-picolibc-nanolib-and-dietlibc-8366a4701355)
 
