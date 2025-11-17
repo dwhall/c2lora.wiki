@@ -8,3 +8,14 @@ Nim compiles to C or C++.  We also configure Nim's compiler to use `arm-none-eab
 * provides a complete-enough implementation to compile and link clang's libc++ and libc++abi
 * does NOT include `alloc`, `free`
 * uses the [Meson](https://mesonbuild.com/) build system.  Download the .msi [here](https://github.com/mesonbuild/meson/releases) 
+
+# [Newlib](https://sourceware.org/newlib/)
+
+* From their front page: Newlib is a C library intended for use on embedded systems. Newlib is only available in source form. It can be compiled for a wide array of processors, and will usually work on any architecture with the addition of a few low-level routines.
+* Under development since 1999.
+
+# References
+
+1) [C Runtime](https://www.inferara.com/en/blog/c-runtime/
+2) [Choosing libc](https://medium.com/@inferara/choosing-the-right-c-library-for-embedded-systems-newlib-picolibc-nanolib-and-dietlibc-8366a4701355)
+
