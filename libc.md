@@ -2,6 +2,21 @@ Nim compiles to C or C++.  We also configure Nim's compiler to use `arm-none-eab
 
 * Nim has its own TLSF allocator that claims to be real-time performant.
 
+# Snapshot
+
+Most of this table comes from [2].
+
+|Feature|Newlib|picolibc|nanolib(Newlib-nano)|dietlibc|EmbeddedArtistry|
+|----|----|----|----|----|----|
+|Primary Goal|Portability, Embedded|Size & Balance(Embedded)|Extreme Size (via Newlib)|Minimum Size (Linux Static)|Portability, quick bring-up|
+|Size|Medium-Large (configurable)|Small-Medium|Very Small|Extremely Small|TBD|
+|Platform|Bare-metal, RTOS, Linux|Bare-metal, RTOS, Linux|Bare-metal, RTOS (via Newlib)|Primarily Linux|Bare-metal, RTOS|
+|Syscalls|Stubs (needs implementation)|Stubs (needs implementation)|Stubs (via Newlib)|Direct Linux Syscalls|TBD|
+|Compliance|Good C/POSIX subset|Good C/POSIX subset|Reduced (feature removal)|Minimalist, Linux-centric|TBD|
+|Build System|Autotools/Make|Meson|Part of Toolchain (GCC specs)|Make|Meson|
+|Key Advantage|Maturity, Portability|Size/Feature Balance, Modern|Tiny size via toolchain flag|Smallest static Linux bins|TBD|
+
+
 # [Embedded Artistry](https://github.com/embeddedartistry/libc)
 
 * their blurb "libc targeted for embedded systems usage. Reduced set of functionality (due to embedded nature). Chosen for portability and quick bringup."
