@@ -37,3 +37,7 @@ See [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
     - nim has better interop with gcc than clang
 * SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
 * [libc](https://github.com/dwhall/c2lora/wiki/libc)
+* Coding style guidance (in order)(aberration tolerated when consistent or appealing):
+    1) [nph](https://github.com/arnetheduck/nph); let the tool do the formatting
+    2) [nep1](https://nim-lang.org/docs/nep1.html)
+    3) [Status style guide](https://status-im.github.io/nim-style-guide/00_introduction.html)
