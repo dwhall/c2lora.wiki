@@ -1,8 +1,10 @@
 * Carrier board: [RAK19007](https://store.rakwireless.com/products/rak19007-wisblock-base-board-2nd-gen)
+    - [Datasheet with schematics](https://docs.rakwireless.com/product-categories/wisblock/rak19007/datasheet/)
     - USB-C
     - power switch (or reset button?)
 
-* Module: [RAK4630](https://store.rakwireless.com/products/rak4631-lpwan-node)
+* Module: [RAK4631](https://store.rakwireless.com/products/rak4631-lpwan-node)
+    - [Datasheet with schematics](https://docs.rakwireless.com/product-categories/wisblock/rak4631/datasheet/)
     - Nordic nRF52840 BLE Core Module with LoRa SX1262
     - Frequency: US915
     - purchased from: [Rokland](https://store.rokland.com/products/rak-wireless-rak4631-nordic-nrf52840-ble-core-module-for-lorawan-with-lora-sx1262)
