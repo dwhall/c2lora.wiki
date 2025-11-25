@@ -41,6 +41,13 @@
     2) [nep1](https://nim-lang.org/docs/nep1.html)
     3) [Status style guide](https://status-im.github.io/nim-style-guide/00_introduction.html)
 
+## Debugging
+
+* The RAK4631 Expansion Board has a 5-pin header for SWD.
+* Two ideas for an affordable USB-SWD adapter [compatible with OpenOCD](https://openocd.org/doc/html/Debug-Adapter-Hardware.html#Debug-Adapter-Hardware):
+    - [Adafruit FT232H](https://www.adafruit.com/product/2264)
+    - [ST-Link from Nucleo](https://www.st.com/en/evaluation-tools/nucleo-f446re.html)
+
 ## Software components
 
 * [libc](https://github.com/dwhall/c2lora/wiki/libc)
