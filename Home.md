@@ -2,7 +2,7 @@
 
 ## Status
 
-* Just getting started
+* Getting started: we're compiling Nim to .elf and .bin; but it doesn't yet appear to run.
 
 ## Near-term TODO:
 
