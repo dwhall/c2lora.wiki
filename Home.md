@@ -26,6 +26,8 @@
 
 * [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
 * SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
+* Notes:
+    - [Cortex-M4 LL Details](https://tonyfu97.github.io/ARM-Cortex-M4/)
 
 ## Development environment
 
