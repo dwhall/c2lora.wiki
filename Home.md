@@ -6,14 +6,17 @@
 
 ## Near-term TODO:
 
-* get cross-compile build working
 * blink an LED
 * establish a bootloader in a protected area of flash (so we don't have to re-flash the bootloader every time)
 * see if we can get a gdb debug channel (USB? SWD? ...)
-* get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
 * start writing/wrapping drivers:
 > * RTC
 > * GPIO
+
+### Done:
+
+* get cross-compile build working
+* get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
 
 ## Goals
 
@@ -25,6 +28,9 @@
 ## Platform
 
 * [Hardware](https://github.com/dwhall/c2lora/wiki/Hardware)
+* [Armv7m Architecture Reference Manual](https://developer.arm.com/documentation/ddi0403/latest)
+* [ARM Cortex-M4 Technical Reference Manual r0p1](https://documentation-service.arm.com/static/5fce431be167456a35b36ade)
+* [Nordic nRF52840 Product Specification v1.11](https://docs-be.nordicsemi.com/bundle/ps_nrf52840/attach/nRF52840_PS_v1.11.pdf?_LANG=enus)
 * SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
 * Notes:
     - [Cortex-M4 LL Details](https://tonyfu97.github.io/ARM-Cortex-M4/)
