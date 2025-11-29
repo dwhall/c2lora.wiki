@@ -32,6 +32,7 @@
 * [ARM Cortex-M4 Technical Reference Manual r0p1](https://documentation-service.arm.com/static/5fce431be167456a35b36ade)
 * [Nordic nRF52840 Product Specification v1.11](https://docs-be.nordicsemi.com/bundle/ps_nrf52840/attach/nRF52840_PS_v1.11.pdf?_LANG=enus)
 * SDK: [nRF5_SDK_17.1.0_ddde560.zip](https://www.nordicsemi.com/Products/nRF52840/Compatible-downloads#infotabs)
+* [RAK4631 UF2 Bootloader](https://github.com/RAKWireless/WisBlock/tree/master/bootloader/RAK4630)
 * Notes:
     - [Cortex-M4 LL Details](https://tonyfu97.github.io/ARM-Cortex-M4/)
 
