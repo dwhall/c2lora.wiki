@@ -10,7 +10,7 @@
 > * RTC
 > * GPIO
 * see if we can get a gdb debug channel (USB? SWD? ...)
-* ✓ blink an LED
+* ✓ blink an LED (commit [3d4349df](https://github.com/dwhall/c2lora/commit/3d4349dfb387098226a0adb3285aead3a12bba69))
 * ✓ establish a bootloader ([Adafruit nRF52](https://github.com/adafruit/Adafruit_nRF52_Bootloader)-derived bootloader was pre-installed
 * ✓ get `arm-none-eabi-gcc` cross-compile build working.
 * ✓ get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
