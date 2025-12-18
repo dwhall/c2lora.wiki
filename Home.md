@@ -47,6 +47,8 @@
     2) [nep1](https://nim-lang.org/docs/nep1.html)
     3) [Status style guide](https://status-im.github.io/nim-style-guide/00_introduction.html)
 
+## [Debugging](https://github.com/dwhall/c2lora/wiki/Debugging)
+
 
 ## Software components
 
