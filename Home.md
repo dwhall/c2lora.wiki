@@ -4,26 +4,23 @@
 
 * Getting started: we're compiling Nim to .elf and .bin; but it doesn't yet appear to run.
 
-## Near-term TODO:
+## Milestones ( ✓ = done )
 
-* blink an LED
-* establish a bootloader in a protected area of flash (so we don't have to re-flash the bootloader every time)
-* see if we can get a gdb debug channel (USB? SWD? ...)
 * start writing/wrapping drivers:
 > * RTC
 > * GPIO
-
-### Done:
-
-* get cross-compile build working
-* get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
+* see if we can get a gdb debug channel (USB? SWD? ...)
+* ✓ blink an LED
+* ✓ establish a bootloader ([Adafruit nRF52](https://github.com/adafruit/Adafruit_nRF52_Bootloader)-derived bootloader was pre-installed
+* ✓ get `arm-none-eabi-gcc` cross-compile build working.
+* ✓ get an SVD file for the nRF52840, run [minisvd2nim](https://github.com/dwhall/minisvd2nim) on it.
 
 ## Goals
 
-* Stream digital voice over LoRa radio packets (not necessarily real time).
 * Create a real-time embedded software project in [Nim](https://nim-lang.org/).
 * Use the [Awsm framework](https://github.com/dwhall/awsm) for event-driven concurrency.
 * Create a hardware-accelerated scheduler.
+* Stream digital voice over LoRa radio packets (not necessarily real time).
 
 ## Platform
 
