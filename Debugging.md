@@ -22,12 +22,14 @@ I have an old Nucleo board with a built-in ST-Link.  REMOVE BOTH JUMPERS from CN
 The ST-Link can be used in three ways:
 1) use openOCD to drive it.  I find this difficult to use unless I let PlatformIO do all the work.
 2) re-flash the ST-Link with BlackMagic (BMP) firmware.
-3) Use the ST-Link with up-to-date firmware with the BlackMagic desktop app.  Here's how:
+3) Use the ST-Link with up-to-date firmware with the BlackMagic desktop app.
+
+The rest of this section explains how to do #3.  Here's background info: 
+https://github.com/blackmagic-debug/blackmagic/blob/main/src/platforms/stlink/README.md
 
 ### Update ST-Link Firmware
 
-* https://www.st.com/en/development-tools/stm32cubeprog.html?dl=redirect
-* download
+* download: https://www.st.com/en/development-tools/stm32cubeprog.html?dl=redirect
 * unzip, install
 * run STM32CubeProgrammer.exe
 * [Firmware upgrade] button on far right 3/4 of the way down
