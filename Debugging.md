@@ -96,7 +96,7 @@ style NRF_TOP fill:none,stroke:none
 
 Run:
 ```
-rm-none-eabi-gdb ## path to current .elf for bin on nrf ##
+arm-none-eabi-gdb ## path to current .elf for bin on nrf ##
 target extended-remote ## OS dependant COM port syntax ##
 monitor connect_rst disable
 monitor swd_scan
