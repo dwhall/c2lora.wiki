@@ -36,7 +36,7 @@ Once completed sucessfully, the blackpill should have a static blue light lit.
 Now plugging in the blackpill to your development machine with USB should result in 2 USB COM devices being detected. From a terminal run:
 
 ```
-rm-none-eabi-gdb
+arm-none-eabi-gdb
 target extended-remote ## OS dependant COM port syntax ##
 ```
 
