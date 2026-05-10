@@ -44,54 +44,8 @@ The OS dependant COM port syntax refers to selecting one of the two COM ports as
 
 Now you should be able to run `monitor version` from the gdb interface to fully verify the blackpill accepted the black magic software.
 
-### Connect the NRF52 to the Blackpill:
-```mermaid
-flowchart TB
-
-%% nRF52
-subgraph NRF[" nRF52 "]
-    direction TB
-    NRF_TOP[ ]
-    NRF_IN1[SWCLK]
-    NRF_IN2[SWDIO]
-    NRF_IN3[GND]
-    NRF_IN4[3.3v]
-    NRF_IN5[RST]
-
-    NRF_TOP ~~~ NRF_IN1 ~~~ NRF_IN2 ~~~ NRF_IN3 ~~~ NRF_IN4 ~~~ NRF_IN5
-end
-
-%% Blackpill
-subgraph BP[" Blackpill Debugger "]
-    direction TB
-    BP_TOP[ ]
-    BP_OUT1[PB8]
-    BP_OUT2[PB9]
-    BP_OUT3[G]
-    BP_OUT4[3.3v]
-    BP_OUT5[PA5]
-
-    BP_TOP ~~~ BP_OUT1 ~~~ BP_OUT2 ~~~ BP_OUT3 ~~~ BP_OUT4 ~~~ BP_OUT5
-end
-
-%% Signal connections
-BP_OUT1 --> NRF_IN1
-BP_OUT2 --> NRF_IN2
-BP_OUT3 --> NRF_IN3
-BP_OUT4 --> NRF_IN4
-BP_OUT5 --> NRF_IN5
-
-%% Signal connections
-BP_PWR((USB Power + Data)) --> BP
-NRF_PWR((USB Power)) --> NRF
-
-%% Styling
-style BP fill:#1e2424,stroke:#333,stroke-width:2px
-style NRF fill:#253018,stroke:#333,stroke-width:2px
-style BP_TOP fill:none,stroke:none
-style NRF_TOP fill:none,stroke:none
-```
-
+### Connect the nRF52 to the Blackpill:
+<img width="1900" height="1240" alt="BlackPill_RAK4630_SWD_conn" src="https://github.com/user-attachments/assets/7c809ab0-ef1a-49ad-93f8-3634c679b7fe" />
 ### Debugging the NRF52 with the Blackpill:
 
 Run:
