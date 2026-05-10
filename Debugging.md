@@ -45,7 +45,9 @@ The OS dependant COM port syntax refers to selecting one of the two COM ports as
 Now you should be able to run `monitor version` from the gdb interface to fully verify the blackpill accepted the black magic software.
 
 ### Connect the nRF52 to the Blackpill:
-<img width="1900" height="1240" alt="BlackPill_RAK4630_SWD_conn" src="https://github.com/user-attachments/assets/7c809ab0-ef1a-49ad-93f8-3634c679b7fe" />
+
+<img alt="BlackPill RAK4630 Single Wire Debug (SWD) connection diagram" src="https://github.com/user-attachments/assets/7c809ab0-ef1a-49ad-93f8-3634c679b7fe" />
+
 ### Debugging the NRF52 with the Blackpill:
 
 Run:
