@@ -46,6 +46,8 @@ Now you should be able to run `monitor version` from the gdb interface to fully 
 
 ### Connect the nRF52 to the Blackpill:
 
+**\*POWER**: DO NOT connect the POWER between the two boards if the nRF52840 is also getting power from its USB.  Only connect POWER if the Blackpill is powered by its USB and the nRF52840 has no other power supply.
+
 <img alt="BlackPill RAK4630 Single Wire Debug (SWD) connection diagram" src="https://github.com/user-attachments/assets/7c809ab0-ef1a-49ad-93f8-3634c679b7fe" />
 
 ### Debugging the NRF52 with the Blackpill:
