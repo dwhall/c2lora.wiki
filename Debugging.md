@@ -44,7 +44,15 @@ The OS dependant COM port syntax refers to selecting one of the two COM ports as
 
 Now you should be able to run `monitor version` from the gdb interface to fully verify the blackpill accepted the black magic software.
 
-### Connect the nRF52 to the Blackpill:
+### Debug/Programming Connection between the nRF52 and the Blackpill:
+
+| STM32 Pin | Blackpill Pin | Signal | RAK4630 Pin | nRF52840 Pin
+| ---       | ---           | ---    | ---         | ---
+| Any GND   | 23            | GND    | 4           | Any VSS
+| Any VDD   | 22            | POWER  | 1           | Any VDD
+| PA5       | 15            | RESET  | 5           | nRESET
+| PB8       | 45            | SWCLK  | 3           | SWDCLK
+| PB9       | 46            | SWDIO  | 2           | SWDIO
 
 **\*POWER**: DO NOT connect the POWER between the two boards if the nRF52840 is also getting power from its USB.  Only connect POWER if the Blackpill is powered by its USB and the nRF52840 has no other power supply.
 
