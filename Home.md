@@ -2,14 +2,11 @@
 
 ## Status
 
-* Getting started: we're compiling Nim to .elf and .bin; but it doesn't yet appear to run.
+* Builds and executes concurrent blinky actors.
 
 ## Milestones ( ✓ = done )
 
-* start writing/wrapping drivers:
-> * RTC
-> * GPIO
-* see if we can get a gdb debug channel (USB? SWD? ...)
+* ✓ got a gdb debug channel over SVD with debug prints (Segger RTT).
 * ✓ blink an LED (commit [3d4349df](https://github.com/dwhall/c2lora/commit/3d4349dfb387098226a0adb3285aead3a12bba69))
 * ✓ establish a bootloader ([Adafruit nRF52](https://github.com/adafruit/Adafruit_nRF52_Bootloader)-derived bootloader was pre-installed
 * ✓ get `arm-none-eabi-gcc` cross-compile build working.
@@ -18,8 +15,8 @@
 ## Goals
 
 * Create a real-time embedded software project in [Nim](https://nim-lang.org/).
-* Use the [Awsm framework](https://github.com/dwhall/awsm) for event-driven concurrency.
-* Create a hardware-accelerated scheduler.
+* Use the [Awsm framework](https://github.com/dwhall/awsm) for event-driven behavior.
+* ✓ Create a hardware-accelerated scheduler.
 * Stream digital voice over LoRa radio packets (not necessarily real time).
 
 ## Platform
